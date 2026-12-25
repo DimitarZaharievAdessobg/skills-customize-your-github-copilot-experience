@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "searching-algorithms-python",
+      "title": "Searching Algorithms in Python",
+      "description": "Implement linear and binary search and compare their efficiency",
+      "path": "assignments/searching-algorithms-python",
+      "dueDate": "2027-01-01",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
